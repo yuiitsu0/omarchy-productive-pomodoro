@@ -52,8 +52,8 @@ beyond a stock Omarchy install:
 - `sh`, plus `pw-play` (PipeWire) or `paplay` (PulseAudio) for the optional
   tick sound. If neither player is available, the tick silently does nothing.
   The sound itself is bundled as `tick.wav`.
-- No network access, no `sudo`, and no extra packages. The plugin stores its
-  state only in its own entry in `~/.config/omarchy/shell.json`.
+- No network access and no extra packages. The plugin stores its state only in
+  its own entry in `~/.config/omarchy/shell.json`.
 
 ## Install
 
@@ -70,11 +70,10 @@ re-place it later:
 omarchy bar put farid.productive-pomodoro --section center
 ```
 
-Or install manually by copying this repository into your plugins folder:
+Or install manually: download this repository as a ZIP from GitHub, extract
+it to `~/.config/omarchy/plugins/farid.productive-pomodoro`, then run:
 
 ```bash
-git clone https://github.com/yuiitsu0/omarchy-productive-pomodoro.git \
-  ~/.config/omarchy/plugins/farid.productive-pomodoro
 omarchy-shell shell rescanPlugins
 omarchy plugin enable farid.productive-pomodoro --section center
 ```
